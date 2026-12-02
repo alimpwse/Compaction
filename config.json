@@ -1,7 +1,7 @@
 {
   "blocks": [
     { "name": "Block 1", "mdd": 0,     "omc": 0,   "tol": 3, "min": 95 },
-    { "name": "Block 2", "mdd": 0,     "omc": 0,   "tol": 3, "min": 95 },
+    { "name": "Block 2", "mdd": 2.018, "omc": 8.9, "tol": 3, "min": 95 },
     { "name": "Block 3", "mdd": 2.067, "omc": 8.1, "tol": 3, "min": 95 },
     { "name": "Block 4", "mdd": 1.98,  "omc": 8.1, "tol": 3, "min": 95 },
     { "name": "Block 5", "mdd": 1.96,  "omc": 8.1, "tol": 3, "min": 95 },
